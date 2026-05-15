@@ -6,24 +6,24 @@ import Icon from '@/components/ui/AppIcon';
 
 const images = [
 {
-  src: "https://images.unsplash.com/photo-1708180841204-db34dc5c00af",
-  alt: 'Premium hardwood briquettes stacked neatly, warm amber tones, natural compressed wood texture, close-up detail',
-  thumb: "https://images.unsplash.com/photo-1708180841204-db34dc5c00af"
+  src: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__2_-1778828623288.jpeg",
+  alt: 'Eco Premium Briquettes close-up view, compressed biomass fuel, natural texture and earthy tones',
+  thumb: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__2_-1778828623288.jpeg"
 },
 {
-  src: "https://images.unsplash.com/photo-1623690976118-2474169ffff2",
-  alt: 'Sunlit forest with tall trees, natural sustainable wood source, bright green canopy, dappled light',
-  thumb: "https://images.unsplash.com/photo-1623690976118-2474169ffff2"
+  src: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__3_-1778828623290.jpeg",
+  alt: 'Eco Premium Briquettes in bulk quantity, high-density compressed fuel ready for use',
+  thumb: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__3_-1778828623290.jpeg"
 },
 {
-  src: "https://images.unsplash.com/photo-1697250487701-5121cacd6e4c",
-  alt: 'Forest pathway through green trees, natural woodland environment, warm golden morning light',
-  thumb: "https://images.unsplash.com/photo-1697250487701-5121cacd6e4c"
+  src: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__6_-1778828623245.jpeg",
+  alt: 'Large supply of Eco Premium Briquettes for commercial and bulk orders',
+  thumb: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__6_-1778828623245.jpeg"
 },
 {
-  src: "https://images.unsplash.com/photo-1729438926804-c435d9fd4b64",
-  alt: 'Dense green forest canopy from below, sustainable sourcing environment, rich deep green tones',
-  thumb: "https://images.unsplash.com/photo-1729438926804-c435d9fd4b64"
+  src: "/assets/images/10-1778828556777.jpg",
+  alt: 'Eco Premium Briquettes stacked and packaged, ready for delivery or collection',
+  thumb: "/assets/images/10-1778828556777.jpg"
 }];
 
 

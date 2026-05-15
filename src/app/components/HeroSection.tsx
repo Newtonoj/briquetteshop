@@ -9,8 +9,8 @@ export default function HeroSection() {
       {/* Full-bleed background image */}
       <div className="absolute inset-0">
         <AppImage
-          src="https://images.unsplash.com/photo-1702998277858-2606b7a19a96"
-          alt="Dense green forest canopy with sunlight filtering through tall trees, lush natural environment, dark rich foliage, deep shadows between trunks"
+          src="/assets/images/10-1778828556777.jpg"
+          alt="Eco Premium Briquettes stacked and ready for use, natural compressed biomass fuel, warm earthy tones"
           fill
           priority
           className="object-cover object-center"
@@ -41,7 +41,7 @@ export default function HeroSection() {
 
           {/* Sub */}
           <p className="text-lg md:text-xl text-white/75 leading-relaxed font-light max-w-lg mb-10">
-            Premium compressed wood briquettes for homes and businesses. 
+            Premium Eco Premium Briquettes for homes and businesses. 
             2× the burn time of firewood, 40% fewer emissions — delivered to your door.
           </p>
 
@@ -60,7 +60,7 @@ export default function HeroSection() {
           {/* Trust bar */}
           <div className="flex flex-wrap items-center gap-6 mt-12 pt-8 border-t border-white/15">
             {[
-            { icon: 'LeafIcon', text: 'FSC Certified Wood' },
+            { icon: 'LeafIcon', text: 'FSC Certified Eco Premium Briquettes' },
             { icon: 'TruckIcon', text: 'Local Delivery Only' },
             { icon: 'StarIcon', text: '4.9 / 5 from 340+ orders' }].
             map((item) =>
