@@ -5,11 +5,11 @@ import Link from 'next/link';
 import Icon from '@/components/ui/AppIcon';
 
 const bundleOptions = [
-  { id: '5kg', label: '5kg Taster', price: 32000, pricePerKg: 6400, tag: '' },
-  { id: '10kg', label: '10kg Standard', price: 54000, pricePerKg: 5400, tag: 'Popular' },
-  { id: '20kg', label: '20kg Bundle', price: 97000, pricePerKg: 4850, tag: 'Save 10%' },
-  { id: '40kg', label: '40kg Bulk Box', price: 180000, pricePerKg: 4500, tag: 'Save 17%' },
-  { id: '500kg', label: '500kg Pallet', price: 1800000, pricePerKg: 3600, tag: 'Trade' },
+  { id: '5kg', label: '5kg Taster', price: 6500, pricePerKg: 1300, tag: '' },
+  { id: '10kg', label: '10kg Standard', price: 13000, pricePerKg: 1300, tag: 'Popular' },
+  { id: '20kg', label: '20kg Bundle', price: 26000, pricePerKg: 1300, tag: '' },
+  { id: '40kg', label: '40kg Bulk Box', price: 52000, pricePerKg: 1300, tag: '' },
+  { id: '500kg', label: '500kg Pallet', price: 600000, pricePerKg: 1200, tag: 'Bulk Rate' },
 ];
 
 export default function ProductInfo() {
@@ -26,7 +26,7 @@ export default function ProductInfo() {
   };
 
   const features = [
-    { icon: 'LeafIcon', text: 'FSC-certified sustainable wood' },
+    { icon: 'LeafIcon', text: 'FSC-certified sustainable Eco Premium Briquettes' },
     { icon: 'FireIcon', text: 'Up to 2× longer burn than logs' },
     { icon: 'CloudIcon', text: '40% fewer emissions than coal' },
     { icon: 'CubeIcon', text: 'No additives, binders, or chemicals' },
@@ -40,7 +40,7 @@ export default function ProductInfo() {
         <Icon name="ChevronRightIcon" size={12} />
         <Link href="/product" className="hover:text-foreground transition-colors">Products</Link>
         <Icon name="ChevronRightIcon" size={12} />
-        <span className="text-foreground font-medium">Premium Hardwood Briquettes</span>
+        <span className="text-foreground font-medium">Eco Premium Briquettes</span>
       </nav>
 
       {/* Title + rating */}
@@ -50,7 +50,7 @@ export default function ProductInfo() {
           <span className="badge badge-new">In Stock</span>
         </div>
         <h1 className="font-display text-4xl md:text-5xl text-foreground leading-tight mt-3">
-          Premium Hardwood Briquettes
+          Eco Premium Briquettes
         </h1>
         <div className="flex items-center gap-3 mt-3">
           <div className="flex gap-0.5">
@@ -64,7 +64,7 @@ export default function ProductInfo() {
 
       {/* Description */}
       <p className="text-base text-muted-foreground leading-relaxed">
-        Made from 100% compressed hardwood sawdust — no bark, no fillers. Our briquettes deliver consistent, high-temperature heat with minimal ash and almost no smoke. Ideal for wood-burning stoves, open fireplaces, pizza ovens, and fire pits.
+        Made from 100% compressed biomass — no bark, no fillers. Our Eco Premium Briquettes deliver consistent, high-temperature heat with minimal ash and almost no smoke. Ideal for cooking stoves, open fireplaces, pizza ovens, and fire pits.
       </p>
 
       {/* Bundle Size Selector */}
@@ -170,7 +170,7 @@ export default function ProductInfo() {
         <div>
           <p className="text-sm font-bold text-foreground">Local delivery or free collection</p>
           <p className="text-xs text-muted-foreground mt-0.5">
-            Bristol area only · Next-day delivery on orders before 2pm · Free collection available
+            Kampala area · Next-day delivery on orders before 2pm · Free collection at Kulambiro, Kisaasi
           </p>
         </div>
       </div>

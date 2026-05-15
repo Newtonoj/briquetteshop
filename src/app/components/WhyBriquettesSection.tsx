@@ -14,13 +14,13 @@ const stats = [
   {
     value: '40%',
     label: 'Fewer Emissions',
-    detail: 'Compressed wood burns more completely — less smoke, less particulate matter, cleaner air.',
+    detail: 'Eco Premium Briquettes burn more completely — less smoke, less particulate matter, cleaner air.',
     icon: 'CloudIcon',
   },
   {
     value: '15%',
     label: 'Lower Cost Per Hour',
-    detail: 'Per kilowatt-hour of heat output, briquettes beat coal and firewood on price.',
+    detail: 'Per kilowatt-hour of heat output, Eco Premium Briquettes beat coal and firewood on price.',
     icon: 'CurrencyPoundIcon',
   },
 ];
@@ -61,7 +61,7 @@ export default function WhyBriquettesSection() {
           </div>
           <div className="fade-up stagger-2 max-w-sm">
             <p className="text-base text-muted-foreground leading-relaxed">
-              Manufactured from sustainably harvested wood waste, compressed under high pressure with no additives or binders.
+              Manufactured from sustainably harvested biomass waste, compressed under high pressure with no additives or binders.
             </p>
             <Link
               href="/product"
@@ -102,7 +102,7 @@ export default function WhyBriquettesSection() {
               For Businesses
             </p>
             <h3 className="font-display text-3xl md:text-4xl text-secondary">
-              Bulk pricing from 500kg+
+              Bulk pricing from 500kg+ at UGX 1,200/kg
             </h3>
             <p className="text-secondary/70 mt-2 text-sm leading-relaxed">
               Restaurants, event venues, and industrial clients — contact us for a custom quote with scheduled deliveries.

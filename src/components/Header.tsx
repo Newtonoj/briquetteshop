@@ -43,13 +43,13 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-6 md:px-10 h-20 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
-            <AppLogo size={36} />
+            <AppLogo size={36} src="/assets/images/20250913_1740_3D_Logo_on_Glass_remix_01k51r664mey8skrpbgbqmysav-1778828593356.png" />
             <span
               className={`font-display text-xl tracking-tight transition-colors ${
                 scrolled ? 'text-foreground' : 'text-white'
               }`}
             >
-              BriquetteShop
+              Eco Global Energies
             </span>
           </Link>
 

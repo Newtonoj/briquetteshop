@@ -25,16 +25,16 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
-  title: 'BriquetteShop — Natural Briquettes, Delivered Locally',
+  title: 'Eco Global Energies — Premium Eco Briquettes, Delivered Locally',
   description:
-    'Shop premium eco-friendly wood briquettes for home and business. Burns longer, cleaner than firewood. Local pickup and delivery available.',
+    'Shop premium eco-friendly Eco Premium Briquettes for home and business. Burns longer, cleaner. Local pickup and delivery available.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
   },
   openGraph: {
-    title: 'BriquetteShop — Natural Briquettes',
-    description: 'Premium eco briquettes for homes & businesses. Local delivery.',
-    images: [{ url: '/assets/images/app_logo.png', width: 1200, height: 630 }],
+    title: 'Eco Global Energies — Premium Eco Briquettes',
+    description: 'Premium Eco Premium Briquettes for homes & businesses. Local delivery.',
+    images: [{ url: '/assets/images/20250913_1740_3D_Logo_on_Glass_remix_01k51r664mey8skrpbgbqmysav-1778828593356.png', width: 1200, height: 630 }],
   },
 };
 
@@ -46,8 +46,8 @@ export default function RootLayout({
       <body className={plusJakartaSans.className}>
         {children}
 
-<script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fbriquettes7053back.builtwithrocket.new&_be=https%3A%2F%2Fappanalytics.rocket.new&_v=0.1.18" />
-<script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2" /></body>
+        <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fbriquettes7053back.builtwithrocket.new&_be=https%3A%2F%2Fappanalytics.rocket.new&_v=0.1.18" />
+        <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2" /></body>
     </html>
   );
 }

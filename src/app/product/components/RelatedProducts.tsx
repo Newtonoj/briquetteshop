@@ -7,25 +7,25 @@ const related = [
 {
   name: 'Starter Taster Pack',
   weight: '5kg',
-  price: 'UGX 32,000',
-  image: "https://images.unsplash.com/photo-1667665094171-682702f3939b",
-  imageAlt: 'Mountain landscape at sunrise with misty forest, natural scenic view, warm tones',
+  price: 'UGX 6,500',
+  image: "/assets/images/10-1778828556777.jpg",
+  imageAlt: 'Eco Premium Briquettes starter pack, small quantity for first-time buyers',
   badge: 'Try First'
 },
 {
-  name: 'Premium Bundle',
+  name: 'Eco Premium Briquettes Bundle',
   weight: '20kg',
-  price: 'UGX 97,000',
-  image: "https://images.unsplash.com/photo-1689882435394-2da8582933b5",
-  imageAlt: 'Sunlit forest with tall trees and green canopy, bright natural light filtering through',
-  badge: 'Save 10%'
+  price: 'UGX 26,000',
+  image: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__3_-1778828623290.jpeg",
+  imageAlt: 'Eco Premium Briquettes 20kg bundle, high-density compressed fuel for regular use',
+  badge: 'Popular'
 },
 {
   name: 'Bulk Trade Pallet',
   weight: '500kg',
-  price: 'UGX 1,800,000',
-  image: "https://images.unsplash.com/photo-1732734111144-fce64983c8f3",
-  imageAlt: 'Forest path with golden morning light filtering through tall green trees',
+  price: 'UGX 600,000',
+  image: "/assets/images/WhatsApp_Image_2026-05-13_at_21.59.42__6_-1778828623245.jpeg",
+  imageAlt: 'Large quantity Eco Premium Briquettes for bulk commercial orders at discounted rate',
   badge: 'B2B'
 }];
 

@@ -7,34 +7,32 @@ const faqs = [
   {
     question: 'What areas do you deliver to?',
     answer:
-      'We currently deliver within a 30-mile radius of our depot in Bristol. Enter your postcode at checkout to confirm availability. We also offer a free collection option from our depot Monday–Saturday, 8am–5pm.',
+      'We currently deliver within Kampala and surrounding areas. Enter your location at checkout to confirm availability. We also offer a free collection option from our Kulambiro, Kisaasi point Monday–Saturday, 8am–5pm.',
   },
   {
     question: 'How much does delivery cost?',
     answer:
-      'Delivery is £4.99 for orders under £40. Orders over £40 qualify for free local delivery. Pallets (500kg+) include free delivery within our zone.',
+      'Delivery fees depend on your location within Kampala. Orders of 500kg and above qualify for our bulk rate of UGX 1,200/kg. Standard orders are priced at UGX 1,300/kg.',
   },
   {
     question: 'How quickly will my order arrive?',
     answer:
-      'Standard delivery is next working day for orders placed before 2pm. Same-day delivery is available on Tuesdays and Thursdays for orders placed before 10am (subject to availability).',
+      'Standard delivery is next working day for orders placed before 2pm. Same-day delivery is available on select days for orders placed before 10am (subject to availability).',
   },
   {
     question: 'Can I collect in person?',
     answer:
-      'Yes — free collection is available from our Bristol depot. Select "Local Collection" at checkout and choose your preferred collection slot. We\'ll confirm by email.',
+      'Yes — free collection is available from our Kulambiro, Kisaasi location. Select "Local Collection" at checkout and choose your preferred collection slot. We\'ll confirm by email.',
   },
   {
     question: 'How are orders packaged for delivery?',
     answer:
-      'Bags are wrapped in heavy-duty moisture-resistant packaging and delivered on a standard pallet or in a box depending on order size. We aim for zero single-use plastic.',
+      'Eco Premium Briquettes are wrapped in heavy-duty moisture-resistant packaging and delivered depending on order size. We aim for zero single-use plastic.',
   },
 ];
 
 const pickupPoints = [
-  { name: 'Bristol Depot', address: 'Unit 12, Avonmouth Industrial Estate, BS11 9AQ', hours: 'Mon–Sat 8am–5pm', type: 'depot' },
-  { name: 'Clifton Collection Point', address: 'Clifton Down Garden Centre, BS8 3HN', hours: 'Mon–Sun 9am–6pm', type: 'partner' },
-  { name: 'Bedminster Drop-off', address: 'East Street Market, BS3 4HR', hours: 'Sat–Sun 8am–2pm', type: 'partner' },
+  { name: 'Kulambiro Collection Point', address: 'Kulambiro, Kisaasi, Uganda', hours: 'Mon–Sat 8am–5pm', type: 'depot' },
 ];
 
 export default function DeliverySection() {
@@ -82,8 +80,8 @@ export default function DeliverySection() {
                   <Icon name="MapPinIcon" size={18} className="text-primary" />
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-foreground">30-mile delivery radius</p>
-                  <p className="text-xs text-muted-foreground">Bristol & surrounding areas</p>
+                  <p className="text-sm font-bold text-foreground">Kampala delivery zone</p>
+                  <p className="text-xs text-muted-foreground">Kisaasi, Kulambiro & surrounding areas</p>
                 </div>
               </div>
               {/* Abstract zone map */}
@@ -93,12 +91,10 @@ export default function DeliverySection() {
                 <div className="absolute w-12 h-12 rounded-full bg-primary/20 border-2 border-primary/50 flex items-center justify-center">
                   <Icon name="BuildingStorefrontIcon" size={16} className="text-primary" />
                 </div>
-                {/* Dots for collection points */}
                 <div className="absolute top-6 right-14 w-3 h-3 rounded-full bg-accent border-2 border-background" />
-                <div className="absolute bottom-6 left-12 w-3 h-3 rounded-full bg-accent border-2 border-background" />
               </div>
               <p className="text-xs text-muted-foreground text-center mt-2">
-                Enter your postcode at checkout to confirm your area
+                Enter your location at checkout to confirm your area
               </p>
             </div>
 
@@ -166,8 +162,8 @@ export default function DeliverySection() {
               <div>
                 <p className="text-sm font-bold text-foreground">Need help with delivery?</p>
                 <p className="text-xs text-muted-foreground mt-0.5">
-                  Call <a href="tel:+441174001234" className="text-primary font-medium hover:underline">0117 400 1234</a> or email{' '}
-                  <a href="mailto:delivery@briquetteshop.co.uk" className="text-primary font-medium hover:underline">delivery@briquetteshop.co.uk</a>
+                  Email{' '}
+                  <a href="mailto:info@ecoglobalenergies.com" className="text-primary font-medium hover:underline">info@ecoglobalenergies.com</a>
                 </p>
               </div>
             </div>

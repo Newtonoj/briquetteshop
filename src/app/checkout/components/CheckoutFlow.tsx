@@ -44,10 +44,10 @@ const steps = [
 
 const cartItems = [
   {
-    name: 'Premium Hardwood Briquettes',
+    name: 'Eco Premium Briquettes',
     bundle: '10kg Standard',
     qty: 2,
-    unitPrice: 54000,
+    unitPrice: 13000,
   },
 ];
 
@@ -107,8 +107,8 @@ export default function CheckoutFlow() {
         <div className="max-w-5xl mx-auto px-6 md:px-10 py-5">
           <div className="flex items-center justify-between mb-5">
             <div className="flex items-center gap-2">
-              <AppLogo size={28} />
-              <span className="font-display text-base text-foreground">BriquetteShop</span>
+              <AppLogo size={28} src="/assets/images/20250913_1740_3D_Logo_on_Glass_remix_01k51r664mey8skrpbgbqmysav-1778828593356.png" />
+              <span className="font-display text-base text-foreground">Eco Global Energies</span>
             </div>
             <Link href="/product" className="text-xs text-muted-foreground hover:text-foreground transition-colors flex items-center gap-1">
               <Icon name="ArrowLeftIcon" size={13} />

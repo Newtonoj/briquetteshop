@@ -12,9 +12,7 @@ interface Props {
 }
 
 const pickupPoints = [
-  { id: 'depot', name: 'Bristol Depot', address: 'Unit 12, Avonmouth Industrial Estate, BS11 9AQ', hours: 'Mon–Sat 8am–5pm' },
-  { id: 'clifton', name: 'Clifton Collection Point', address: 'Clifton Down Garden Centre, BS8 3HN', hours: 'Mon–Sun 9am–6pm' },
-  { id: 'bedminster', name: 'Bedminster Drop-off', address: 'East Street Market, BS3 4HR', hours: 'Sat–Sun 8am–2pm' },
+  { id: 'kulambiro', name: 'Kulambiro Collection Point', address: 'Kulambiro, Kisaasi, Uganda', hours: 'Mon–Sat 8am–5pm' },
 ];
 
 export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) {
@@ -27,7 +25,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
     <form onSubmit={handleSubmit} className="flex flex-col gap-8">
       <div>
         <h2 className="font-display text-3xl text-foreground mb-1">Delivery Method</h2>
-        <p className="text-sm text-muted-foreground">Local Bristol area only</p>
+        <p className="text-sm text-muted-foreground">Kampala area only</p>
       </div>
 
       {/* Method toggle */}
@@ -41,7 +39,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
         >
           <Icon name="TruckIcon" size={20} className="text-primary mb-2" />
           <p className="text-sm font-bold text-foreground">Home Delivery</p>
-          <p className="text-xs text-muted-foreground mt-0.5">£4.99 · Free over £40</p>
+          <p className="text-xs text-muted-foreground mt-0.5">Kampala area delivery</p>
           <p className="text-xs text-primary font-medium mt-1">Next working day</p>
         </button>
         <button
@@ -68,7 +66,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
             <input
               type="text"
               required
-              placeholder="12 Maple Street"
+              placeholder="Plot 12, Kampala Road"
               value={data.address}
               onChange={(e) => onChange({ address: e.target.value })}
               className="input-field"
@@ -77,12 +75,12 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
           <div className="grid grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
               <label className="text-xs font-bold uppercase tracking-[0.25em] text-muted-foreground">
-                City *
+                Area / District *
               </label>
               <input
                 type="text"
                 required
-                placeholder="Bristol"
+                placeholder="Kampala"
                 value={data.city}
                 onChange={(e) => onChange({ city: e.target.value })}
                 className="input-field"
@@ -90,12 +88,11 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
             </div>
             <div className="flex flex-col gap-1.5">
               <label className="text-xs font-bold uppercase tracking-[0.25em] text-muted-foreground">
-                Postcode *
+                Landmark (optional)
               </label>
               <input
                 type="text"
-                required
-                placeholder="BS1 4BJ"
+                placeholder="Near Kisaasi roundabout"
                 value={data.postcode}
                 onChange={(e) => onChange({ postcode: e.target.value })}
                 className="input-field"
@@ -105,7 +102,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
           <div className="flex items-start gap-3 p-4 rounded-xl bg-muted/60 border border-border">
             <Icon name="InformationCircleIcon" size={16} className="text-primary shrink-0 mt-0.5" />
             <p className="text-xs text-muted-foreground leading-relaxed">
-              We deliver within 30 miles of Bristol. If your postcode is outside our zone, we&apos;ll contact you to arrange collection.
+              We deliver within Kampala and surrounding areas. If your location is outside our zone, we&apos;ll contact you to arrange collection.
             </p>
           </div>
           <div className="flex flex-col gap-1.5">
@@ -114,7 +111,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
             </label>
             <textarea
               rows={2}
-              placeholder="e.g. Leave at side gate if no answer"
+              placeholder="e.g. Call on arrival, gate code is 1234"
               value={data.notes}
               onChange={(e) => onChange({ notes: e.target.value })}
               className="input-field resize-none"
