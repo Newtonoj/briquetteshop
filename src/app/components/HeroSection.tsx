@@ -28,19 +28,19 @@ export default function HeroSection() {
           {/* Eyebrow */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/8 backdrop-blur-sm mb-8">
             <span className="w-1.5 h-1.5 rounded-full bg-accent animate-bounce-gentle" />
-            <span className="text-xs font-bold uppercase tracking-[0.35em] text-white/90">
+            <span className="text-xs font-bold uppercase tracking-[0.35em] text-yellow-300/90">
               Eco-Certified Briquettes
             </span>
           </div>
 
           {/* Headline */}
-          <h1 className="font-display text-hero-xl text-white mb-6">
+          <h1 className="font-display text-hero-xl text-yellow-300 mb-6">
             Burns Longer.<br />
             <span className="italic opacity-90">Burns Cleaner.</span>
           </h1>
 
           {/* Sub */}
-          <p className="text-lg md:text-xl text-white/75 leading-relaxed font-light max-w-lg mb-10">
+          <p className="text-lg md:text-xl text-yellow-200/85 leading-relaxed font-light max-w-lg mb-10">
             Premium compressed wood briquettes for homes and businesses. 
             2× the burn time of firewood, 40% fewer emissions — delivered to your door.
           </p>
@@ -64,7 +64,7 @@ export default function HeroSection() {
             { icon: 'TruckIcon', text: 'Local Delivery Only' },
             { icon: 'StarIcon', text: '4.9 / 5 from 340+ orders' }].
             map((item) =>
-            <div key={item.text} className="flex items-center gap-2 text-white/70">
+            <div key={item.text} className="flex items-center gap-2 text-yellow-200/80">
                 <Icon name={item.icon as 'LeafIcon'} size={15} className="text-accent" />
                 <span className="text-xs font-medium">{item.text}</span>
               </div>

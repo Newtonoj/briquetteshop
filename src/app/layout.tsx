@@ -25,14 +25,14 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
-  title: 'BriquetteShop — Natural Briquettes, Delivered Locally',
+  title: 'Eco Global Energies — Natural Briquettes, Delivered Locally',
   description:
     'Shop premium eco-friendly wood briquettes for home and business. Burns longer, cleaner than firewood. Local pickup and delivery available.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
   },
   openGraph: {
-    title: 'BriquetteShop — Natural Briquettes',
+    title: 'Eco Global Energies — Natural Briquettes',
     description: 'Premium eco briquettes for homes & businesses. Local delivery.',
     images: [{ url: '/assets/images/app_logo.png', width: 1200, height: 630 }],
   },

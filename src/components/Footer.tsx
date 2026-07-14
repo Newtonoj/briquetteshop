@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="flex flex-col gap-4 max-w-xs">
             <div className="flex items-center gap-2.5">
               <AppLogo size={32} />
-              <span className="font-display text-lg text-foreground">BriquetteShop</span>
+              <span className="font-display text-lg text-foreground">Eco Global Energies</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Sustainably sourced briquettes for homes and businesses. Burns longer. Burns cleaner.
@@ -33,7 +33,7 @@ export default function Footer() {
                 <Icon name="GlobeAltIcon" size={15} />
               </a>
               <a
-                href="mailto:hello@briquetteshop.co.uk"
+                href="mailto:hello@ecoglobalenergies.com"
                 className="w-9 h-9 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground transition-all"
                 aria-label="Email"
               >
@@ -83,7 +83,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 pt-6 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-3">
-          <p className="text-xs text-muted-foreground">© 2026 BriquetteShop Ltd. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">© 2026 Eco Global Energies. All rights reserved.</p>
           <div className="flex items-center gap-1 text-xs text-muted-foreground">
             <Icon name="LeafIcon" size={13} className="text-primary" />
             Certified sustainable sourcing

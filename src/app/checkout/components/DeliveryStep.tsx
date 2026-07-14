@@ -12,9 +12,9 @@ interface Props {
 }
 
 const pickupPoints = [
-  { id: 'depot', name: 'Bristol Depot', address: 'Unit 12, Avonmouth Industrial Estate, BS11 9AQ', hours: 'Mon–Sat 8am–5pm' },
-  { id: 'clifton', name: 'Clifton Collection Point', address: 'Clifton Down Garden Centre, BS8 3HN', hours: 'Mon–Sun 9am–6pm' },
-  { id: 'bedminster', name: 'Bedminster Drop-off', address: 'East Street Market, BS3 4HR', hours: 'Sat–Sun 8am–2pm' },
+  { id: 'kisaasi', name: 'Kisaasi Depot', address: 'Kisaasi, Kulambiro, Kampala, Uganda', hours: 'Mon–Sat 8am–5pm' },
+  { id: 'nakawa', name: 'Nakawa Collection Point', address: 'Nakawa Industrial Area, Kampala, Uganda', hours: 'Mon–Sun 9am–6pm' },
+  { id: 'ntinda', name: 'Ntinda Drop-off', address: 'Ntinda Trading Centre, Kampala, Uganda', hours: 'Sat–Sun 8am–2pm' },
 ];
 
 export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) {
@@ -27,7 +27,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
     <form onSubmit={handleSubmit} className="flex flex-col gap-8">
       <div>
         <h2 className="font-display text-3xl text-foreground mb-1">Delivery Method</h2>
-        <p className="text-sm text-muted-foreground">Local Bristol area only</p>
+        <p className="text-sm text-muted-foreground">Kampala & surrounding areas</p>
       </div>
 
       {/* Method toggle */}
@@ -82,7 +82,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
               <input
                 type="text"
                 required
-                placeholder="Bristol"
+                placeholder="Kampala"
                 value={data.city}
                 onChange={(e) => onChange({ city: e.target.value })}
                 className="input-field"
@@ -95,7 +95,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
               <input
                 type="text"
                 required
-                placeholder="BS1 4BJ"
+                placeholder="e.g. Ntinda, Kololo"
                 value={data.postcode}
                 onChange={(e) => onChange({ postcode: e.target.value })}
                 className="input-field"
@@ -105,7 +105,7 @@ export default function DeliveryStep({ data, onChange, onNext, onBack }: Props) 
           <div className="flex items-start gap-3 p-4 rounded-xl bg-muted/60 border border-border">
             <Icon name="InformationCircleIcon" size={16} className="text-primary shrink-0 mt-0.5" />
             <p className="text-xs text-muted-foreground leading-relaxed">
-              We deliver within 30 miles of Bristol. If your postcode is outside our zone, we&apos;ll contact you to arrange collection.
+              We deliver within Kampala and surrounding areas. If your location is outside our zone, we&apos;ll contact you to arrange collection.
             </p>
           </div>
           <div className="flex flex-col gap-1.5">

@@ -7,12 +7,12 @@ const faqs = [
   {
     question: 'What areas do you deliver to?',
     answer:
-      'We currently deliver within a 30-mile radius of our depot in Bristol. Enter your postcode at checkout to confirm availability. We also offer a free collection option from our depot Monday–Saturday, 8am–5pm.',
+      'We currently deliver within Kampala and surrounding areas from our depot in Kisaasi, Kulambiro. Enter your location at checkout to confirm availability. We also offer a free collection option from our depot Monday–Saturday, 8am–5pm.',
   },
   {
     question: 'How much does delivery cost?',
     answer:
-      'Delivery is £4.99 for orders under £40. Orders over £40 qualify for free local delivery. Pallets (500kg+) include free delivery within our zone.',
+      'Delivery is UGX 15,000 for standard orders. Orders over UGX 150,000 qualify for free local delivery. Bulk orders (500kg+) include free delivery within our zone.',
   },
   {
     question: 'How quickly will my order arrive?',
@@ -32,9 +32,9 @@ const faqs = [
 ];
 
 const pickupPoints = [
-  { name: 'Bristol Depot', address: 'Unit 12, Avonmouth Industrial Estate, BS11 9AQ', hours: 'Mon–Sat 8am–5pm', type: 'depot' },
-  { name: 'Clifton Collection Point', address: 'Clifton Down Garden Centre, BS8 3HN', hours: 'Mon–Sun 9am–6pm', type: 'partner' },
-  { name: 'Bedminster Drop-off', address: 'East Street Market, BS3 4HR', hours: 'Sat–Sun 8am–2pm', type: 'partner' },
+  { name: 'Kisaasi Depot', address: 'Kisaasi, Kulambiro, Kampala, Uganda', hours: 'Mon–Sat 8am–5pm', type: 'depot' },
+  { name: 'Nakawa Collection Point', address: 'Nakawa Industrial Area, Kampala, Uganda', hours: 'Mon–Sun 9am–6pm', type: 'partner' },
+  { name: 'Ntinda Drop-off', address: 'Ntinda Trading Centre, Kampala, Uganda', hours: 'Sat–Sun 8am–2pm', type: 'partner' },
 ];
 
 export default function DeliverySection() {
@@ -82,8 +82,8 @@ export default function DeliverySection() {
                   <Icon name="MapPinIcon" size={18} className="text-primary" />
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-foreground">30-mile delivery radius</p>
-                  <p className="text-xs text-muted-foreground">Bristol & surrounding areas</p>
+                  <p className="text-sm font-bold text-foreground">Kampala delivery zone</p>
+                  <p className="text-xs text-muted-foreground">Kisaasi, Kulambiro & surrounding areas</p>
                 </div>
               </div>
               {/* Abstract zone map */}
@@ -98,7 +98,7 @@ export default function DeliverySection() {
                 <div className="absolute bottom-6 left-12 w-3 h-3 rounded-full bg-accent border-2 border-background" />
               </div>
               <p className="text-xs text-muted-foreground text-center mt-2">
-                Enter your postcode at checkout to confirm your area
+                Enter your area at checkout to confirm delivery availability
               </p>
             </div>
 
@@ -166,8 +166,8 @@ export default function DeliverySection() {
               <div>
                 <p className="text-sm font-bold text-foreground">Need help with delivery?</p>
                 <p className="text-xs text-muted-foreground mt-0.5">
-                  Call <a href="tel:+441174001234" className="text-primary font-medium hover:underline">0117 400 1234</a> or email{' '}
-                  <a href="mailto:delivery@briquetteshop.co.uk" className="text-primary font-medium hover:underline">delivery@briquetteshop.co.uk</a>
+                  Call <a href="tel:+256700000000" className="text-primary font-medium hover:underline">+256 700 000000</a> or email{' '}
+                  <a href="mailto:delivery@ecoglobalenergies.com" className="text-primary font-medium hover:underline">delivery@ecoglobalenergies.com</a>
                 </p>
               </div>
             </div>

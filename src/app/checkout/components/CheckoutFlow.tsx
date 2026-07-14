@@ -108,7 +108,7 @@ export default function CheckoutFlow() {
           <div className="flex items-center justify-between mb-5">
             <div className="flex items-center gap-2">
               <AppLogo size={28} />
-              <span className="font-display text-base text-foreground">BriquetteShop</span>
+              <span className="font-display text-base text-foreground">Eco Global Energies</span>
             </div>
             <Link href="/product" className="text-xs text-muted-foreground hover:text-foreground transition-colors flex items-center gap-1">
               <Icon name="ArrowLeftIcon" size={13} />
