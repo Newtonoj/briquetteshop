@@ -8,7 +8,7 @@ import Icon from '@/components/ui/AppIcon';
 const testimonials = [
 {
   name: 'Margaret Thornton',
-  role: 'Homeowner, Bristol',
+  role: 'Homeowner, Kampala',
   stars: 5,
   quote:
   "Switched from logs two winters ago and haven't looked back. The briquettes are cleaner to handle, light easily, and my lounge stays warm for hours on just a few pieces.",
@@ -18,7 +18,7 @@ const testimonials = [
 },
 {
   name: 'James Okafor',
-  role: 'Head Chef, The Copper Kettle Restaurant',
+  role: 'Head Chef, The Copper Kettle Restaurant, Entebbe',
   stars: 5,
   quote:
   "We use them in our outdoor pizza oven. Consistent heat, minimal ash, and the bulk pallet pricing makes it genuinely cost-effective compared to what we were paying for charcoal.",
@@ -28,7 +28,7 @@ const testimonials = [
 },
 {
   name: 'Fiona MacLeod',
-  role: 'B&B Owner, Scottish Highlands',
+  role: 'B&B Owner, Jinja',
   stars: 5,
   quote:
   "Our guests always comment on the lovely warm fires. The local delivery is a lifesaver — we're fairly remote and the team always accommodates our schedule.",

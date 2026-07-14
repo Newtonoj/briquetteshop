@@ -24,7 +24,7 @@ export default function ConfirmationStep({ orderNumber, email, total }: Props) {
     {
       icon: 'PhoneIcon',
       title: 'Questions? We\'re here',
-      detail: 'Call 0117 400 1234 or email delivery@briquetteshop.co.uk',
+      detail: 'Call +256 700 000000 or email delivery@ecoglobalenergies.com',
     },
   ];
 
@@ -34,7 +34,7 @@ export default function ConfirmationStep({ orderNumber, email, total }: Props) {
       <div className="border-b border-border px-6 md:px-10 py-5 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <AppLogo size={28} />
-          <span className="font-display text-base text-foreground">BriquetteShop</span>
+          <span className="font-display text-base text-foreground">Eco Global Energies</span>
         </div>
       </div>
 

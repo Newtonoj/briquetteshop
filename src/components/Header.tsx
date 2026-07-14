@@ -46,10 +46,10 @@ export default function Header() {
             <AppLogo size={36} />
             <span
               className={`font-display text-xl tracking-tight transition-colors ${
-                scrolled ? 'text-foreground' : 'text-white'
+                scrolled ? 'text-foreground' : 'text-yellow-400'
               }`}
             >
-              BriquetteShop
+              Eco Global Energies
             </span>
           </Link>
 
@@ -62,7 +62,7 @@ export default function Header() {
                 className={`px-4 py-2 text-xs font-bold uppercase tracking-widest rounded-full transition-all ${
                   scrolled
                     ? 'text-foreground/70 hover:text-foreground hover:bg-muted'
-                    : 'text-white/80 hover:text-white hover:bg-white/10'
+                    : 'text-yellow-300/90 hover:text-yellow-200 hover:bg-white/10'
                 }`}
               >
                 {link?.label}
@@ -75,7 +75,7 @@ export default function Header() {
             <Link
               href="/product"
               className={`hidden md:flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest transition-colors ${
-                scrolled ? 'text-foreground/60 hover:text-foreground' : 'text-white/70 hover:text-white'
+                scrolled ? 'text-foreground/60 hover:text-foreground' : 'text-yellow-300/80 hover:text-yellow-200'
               }`}
             >
               <Icon name="UserIcon" size={16} />
@@ -89,7 +89,7 @@ export default function Header() {
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
               className={`md:hidden p-2 rounded-lg transition-colors ${
-                scrolled ? 'text-foreground' : 'text-white'
+                scrolled ? 'text-foreground' : 'text-yellow-400'
               }`}
               aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
             >
